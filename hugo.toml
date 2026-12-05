@@ -1,5 +1,5 @@
 baseURL = "https://justthegood.news/"
-languageCode = "en-nz"
+locale = "en-nz"
 title = "Just The Good News"
 
 [params]
